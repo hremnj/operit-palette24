@@ -1,0 +1,602 @@
+[
+  {
+    "id": "01-minimal-light",
+    "groupId": "01-minimal",
+    "groupName": "简约",
+    "name": "简约 · 日间",
+    "mode": "light",
+    "palette": [
+      "#171C24",
+      "#667080",
+      "#CBD0D9",
+      "#F5F7FA",
+      "#2D5FD0"
+    ],
+    "colors": {
+      "customPrimaryColor": 4281163728,
+      "customSecondaryColor": 4284903552,
+      "sidebarBackgroundColor": 4293520883,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4293981176,
+      "bubbleAiTextColor": 4279704612,
+      "bubbleUserBubbleColor": 4281163728,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4281163728
+    }
+  },
+  {
+    "id": "01-minimal-dark",
+    "groupId": "01-minimal",
+    "groupName": "简约",
+    "name": "简约 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#171C24",
+      "#667080",
+      "#CBD0D9",
+      "#F5F7FA",
+      "#2D5FD0"
+    ],
+    "colors": {
+      "customPrimaryColor": 4288395519,
+      "customSecondaryColor": 4289377734,
+      "sidebarBackgroundColor": 4279704612,
+      "inputBackgroundColor": 4280429111,
+      "bubbleAiBubbleColor": 4280429111,
+      "bubbleAiTextColor": 4294309882,
+      "bubbleUserBubbleColor": 4280567968,
+      "bubbleUserTextColor": 4294309882,
+      "cursorUserBubbleColor": 4280567968
+    }
+  },
+  {
+    "id": "02-autumn-light",
+    "groupId": "02-autumn",
+    "groupName": "秋日暖光",
+    "name": "秋日暖光 · 日间",
+    "mode": "light",
+    "palette": [
+      "#780000",
+      "#FCBF49",
+      "#E07A1F",
+      "#D95625",
+      "#C62828"
+    ],
+    "colors": {
+      "customPrimaryColor": 4291176488,
+      "customSecondaryColor": 4290010386,
+      "sidebarBackgroundColor": 4294502352,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4294963418,
+      "bubbleAiTextColor": 4283377692,
+      "bubbleUserBubbleColor": 4288293152,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4288293152
+    }
+  },
+  {
+    "id": "02-autumn-dark",
+    "groupId": "02-autumn",
+    "groupName": "秋日暖光",
+    "name": "秋日暖光 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#780000",
+      "#FCBF49",
+      "#E07A1F",
+      "#D95625",
+      "#C62828"
+    ],
+    "colors": {
+      "customPrimaryColor": 4294754121,
+      "customSecondaryColor": 4293960297,
+      "sidebarBackgroundColor": 4280883990,
+      "inputBackgroundColor": 4281869341,
+      "bubbleAiBubbleColor": 4281869341,
+      "bubbleAiTextColor": 4294963418,
+      "bubbleUserBubbleColor": 4286264355,
+      "bubbleUserTextColor": 4294963418,
+      "cursorUserBubbleColor": 4286264355
+    }
+  },
+  {
+    "id": "03-ocean-light",
+    "groupId": "03-ocean",
+    "groupName": "海风蓝",
+    "name": "海风蓝 · 日间",
+    "mode": "light",
+    "palette": [
+      "#03045E",
+      "#0077B6",
+      "#00B4D8",
+      "#90E0EF",
+      "#CAF0F8"
+    ],
+    "colors": {
+      "customPrimaryColor": 4278220726,
+      "customSecondaryColor": 4278216832,
+      "sidebarBackgroundColor": 4292998394,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4293589244,
+      "bubbleAiTextColor": 4279516243,
+      "bubbleUserBubbleColor": 4278220726,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4278220726
+    }
+  },
+  {
+    "id": "03-ocean-dark",
+    "groupId": "03-ocean",
+    "groupName": "海风蓝",
+    "name": "海风蓝 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#03045E",
+      "#0077B6",
+      "#00B4D8",
+      "#90E0EF",
+      "#CAF0F8"
+    ],
+    "colors": {
+      "customPrimaryColor": 4287684847,
+      "customSecondaryColor": 4282763487,
+      "sidebarBackgroundColor": 4279248435,
+      "inputBackgroundColor": 4279711815,
+      "bubbleAiBubbleColor": 4279711815,
+      "bubbleAiTextColor": 4293524223,
+      "bubbleUserBubbleColor": 4278671996,
+      "bubbleUserTextColor": 4293524223,
+      "cursorUserBubbleColor": 4278671996
+    }
+  },
+  {
+    "id": "04-olive-light",
+    "groupId": "04-olive",
+    "groupName": "橄榄庭院",
+    "name": "橄榄庭院 · 日间",
+    "mode": "light",
+    "palette": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ],
+    "colors": {
+      "customPrimaryColor": 4284509240,
+      "customSecondaryColor": 4287255838,
+      "sidebarBackgroundColor": 4294242518,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4294505959,
+      "bubbleAiTextColor": 4280825368,
+      "bubbleUserBubbleColor": 4284509240,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4284509240
+    }
+  },
+  {
+    "id": "04-olive-dark",
+    "groupId": "04-olive",
+    "groupName": "橄榄庭院",
+    "name": "橄榄庭院 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ],
+    "colors": {
+      "customPrimaryColor": 4292140965,
+      "customSecondaryColor": 4292714846,
+      "sidebarBackgroundColor": 4280494620,
+      "inputBackgroundColor": 4281350180,
+      "bubbleAiBubbleColor": 4281350180,
+      "bubbleAiTextColor": 4294900448,
+      "bubbleUserBubbleColor": 4282733099,
+      "bubbleUserTextColor": 4294900448,
+      "cursorUserBubbleColor": 4282733099
+    }
+  },
+  {
+    "id": "05-twilight-light",
+    "groupId": "05-twilight",
+    "groupName": "暮光紫",
+    "name": "暮光紫 · 日间",
+    "mode": "light",
+    "palette": [
+      "#9DE0F5",
+      "#8B8CDE",
+      "#603DBD",
+      "#541388",
+      "#2E0A36"
+    ],
+    "colors": {
+      "customPrimaryColor": 4284497341,
+      "customSecondaryColor": 4283700104,
+      "sidebarBackgroundColor": 4293847544,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4294176506,
+      "bubbleAiTextColor": 4281207350,
+      "bubbleUserBubbleColor": 4284497341,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4284497341
+    }
+  },
+  {
+    "id": "05-twilight-dark",
+    "groupId": "05-twilight",
+    "groupName": "暮光紫",
+    "name": "暮光紫 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#9DE0F5",
+      "#8B8CDE",
+      "#603DBD",
+      "#541388",
+      "#2E0A36"
+    ],
+    "colors": {
+      "customPrimaryColor": 4290360051,
+      "customSecondaryColor": 4288536821,
+      "sidebarBackgroundColor": 4280555311,
+      "inputBackgroundColor": 4281540930,
+      "bubbleAiBubbleColor": 4281540930,
+      "bubbleAiTextColor": 4294439167,
+      "bubbleUserBubbleColor": 4283708033,
+      "bubbleUserTextColor": 4294439167,
+      "cursorUserBubbleColor": 4283708033
+    }
+  },
+  {
+    "id": "06-black-gold-light",
+    "groupId": "06-black-gold",
+    "groupName": "黑金",
+    "name": "黑金 · 日间",
+    "mode": "light",
+    "palette": [
+      "#000000",
+      "#14213D",
+      "#FCA311",
+      "#E5E5E5",
+      "#FFFFFF"
+    ],
+    "colors": {
+      "customPrimaryColor": 4287256320,
+      "customSecondaryColor": 4279509309,
+      "sidebarBackgroundColor": 4294046452,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4294243573,
+      "bubbleAiTextColor": 4279509309,
+      "bubbleUserBubbleColor": 4279509309,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4279509309
+    }
+  },
+  {
+    "id": "06-black-gold-dark",
+    "groupId": "06-black-gold",
+    "groupName": "黑金",
+    "name": "黑金 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#000000",
+      "#14213D",
+      "#FCA311",
+      "#E5E5E5",
+      "#FFFFFF"
+    ],
+    "colors": {
+      "customPrimaryColor": 4294746897,
+      "customSecondaryColor": 4291417059,
+      "sidebarBackgroundColor": 4278849563,
+      "inputBackgroundColor": 4279509309,
+      "bubbleAiBubbleColor": 4279509309,
+      "bubbleAiTextColor": 4294967295,
+      "bubbleUserBubbleColor": 4294746897,
+      "bubbleUserTextColor": 4279509309,
+      "cursorUserBubbleColor": 4294746897
+    }
+  },
+  {
+    "id": "07-mint-light",
+    "groupId": "07-mint",
+    "groupName": "雾青薄荷",
+    "name": "雾青薄荷 · 日间",
+    "mode": "light",
+    "palette": [
+      "#1B4D3E",
+      "#246451",
+      "#68B39F",
+      "#ADE0D1",
+      "#EDF8F3"
+    ],
+    "colors": {
+      "customPrimaryColor": 4280575057,
+      "customSecondaryColor": 4281629547,
+      "sidebarBackgroundColor": 4293194476,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4293785843,
+      "bubbleAiTextColor": 4279844146,
+      "bubbleUserBubbleColor": 4280575057,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4280575057
+    }
+  },
+  {
+    "id": "07-mint-dark",
+    "groupId": "07-mint",
+    "groupName": "雾青薄荷",
+    "name": "雾青薄荷 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#1B4D3E",
+      "#246451",
+      "#68B39F",
+      "#ADE0D1",
+      "#EDF8F3"
+    ],
+    "colors": {
+      "customPrimaryColor": 4289585361,
+      "customSecondaryColor": 4285051807,
+      "sidebarBackgroundColor": 4279446309,
+      "inputBackgroundColor": 4279975219,
+      "bubbleAiBubbleColor": 4279975219,
+      "bubbleAiTextColor": 4293785843,
+      "bubbleUserBubbleColor": 4280575057,
+      "bubbleUserTextColor": 4293785843,
+      "cursorUserBubbleColor": 4280575057
+    }
+  },
+  {
+    "id": "08-rose-light",
+    "groupId": "08-rose",
+    "groupName": "樱雾玫瑰",
+    "name": "樱雾玫瑰 · 日间",
+    "mode": "light",
+    "palette": [
+      "#61243F",
+      "#8C3558",
+      "#C47B9D",
+      "#E8BFD2",
+      "#F8E7EF"
+    ],
+    "colors": {
+      "customPrimaryColor": 4287378776,
+      "customSecondaryColor": 4287780979,
+      "sidebarBackgroundColor": 4294437103,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4294701044,
+      "bubbleAiTextColor": 4284556351,
+      "bubbleUserBubbleColor": 4287378776,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4287378776
+    }
+  },
+  {
+    "id": "08-rose-dark",
+    "groupId": "08-rose",
+    "groupName": "樱雾玫瑰",
+    "name": "樱雾玫瑰 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#61243F",
+      "#8C3558",
+      "#C47B9D",
+      "#E8BFD2",
+      "#F8E7EF"
+    ],
+    "colors": {
+      "customPrimaryColor": 4293443538,
+      "customSecondaryColor": 4292251311,
+      "sidebarBackgroundColor": 4281211686,
+      "inputBackgroundColor": 4282590773,
+      "bubbleAiBubbleColor": 4282590773,
+      "bubbleAiTextColor": 4294502383,
+      "bubbleUserBubbleColor": 4285739855,
+      "bubbleUserTextColor": 4294502383,
+      "cursorUserBubbleColor": 4285739855
+    }
+  },
+  {
+    "id": "09-glacier-light",
+    "groupId": "09-glacier",
+    "groupName": "冰川石墨",
+    "name": "冰川石墨 · 日间",
+    "mode": "light",
+    "palette": [
+      "#23384D",
+      "#334C64",
+      "#7194AF",
+      "#BEDFF1",
+      "#EDF4FC"
+    ],
+    "colors": {
+      "customPrimaryColor": 4281551972,
+      "customSecondaryColor": 4282870404,
+      "sidebarBackgroundColor": 4292864755,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4292996084,
+      "bubbleAiTextColor": 4280498253,
+      "bubbleUserBubbleColor": 4281551972,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4281551972
+    }
+  },
+  {
+    "id": "09-glacier-dark",
+    "groupId": "09-glacier",
+    "groupName": "冰川石墨",
+    "name": "冰川石墨 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#23384D",
+      "#334C64",
+      "#7194AF",
+      "#BEDFF1",
+      "#EDF4FC"
+    ],
+    "colors": {
+      "customPrimaryColor": 4290699249,
+      "customSecondaryColor": 4285633711,
+      "sidebarBackgroundColor": 4279971134,
+      "inputBackgroundColor": 4280300871,
+      "bubbleAiBubbleColor": 4280300871,
+      "bubbleAiTextColor": 4293784828,
+      "bubbleUserBubbleColor": 4281551972,
+      "bubbleUserTextColor": 4293784828,
+      "cursorUserBubbleColor": 4281551972
+    }
+  },
+  {
+    "id": "10-coffee-light",
+    "groupId": "10-coffee",
+    "groupName": "奶油咖啡",
+    "name": "奶油咖啡 · 日间",
+    "mode": "light",
+    "palette": [
+      "#513627",
+      "#704B36",
+      "#A8794F",
+      "#ECC38E",
+      "#F5E8D6"
+    ],
+    "colors": {
+      "customPrimaryColor": 4285549366,
+      "customSecondaryColor": 4287190316,
+      "sidebarBackgroundColor": 4294043094,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4294702315,
+      "bubbleAiTextColor": 4283512359,
+      "bubbleUserBubbleColor": 4285549366,
+      "bubbleUserTextColor": 4294965745,
+      "cursorUserBubbleColor": 4285549366
+    }
+  },
+  {
+    "id": "10-coffee-dark",
+    "groupId": "10-coffee",
+    "groupName": "奶油咖啡",
+    "name": "奶油咖啡 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#513627",
+      "#704B36",
+      "#A8794F",
+      "#ECC38E",
+      "#F5E8D6"
+    ],
+    "colors": {
+      "customPrimaryColor": 4293706638,
+      "customSecondaryColor": 4291403121,
+      "sidebarBackgroundColor": 4281016602,
+      "inputBackgroundColor": 4282002466,
+      "bubbleAiBubbleColor": 4282002466,
+      "bubbleAiTextColor": 4294306006,
+      "bubbleUserBubbleColor": 4285155634,
+      "bubbleUserTextColor": 4294306006,
+      "cursorUserBubbleColor": 4285155634
+    }
+  },
+  {
+    "id": "11-coral-light",
+    "groupId": "11-coral",
+    "groupName": "珊瑚海岸",
+    "name": "珊瑚海岸 · 日间",
+    "mode": "light",
+    "palette": [
+      "#16464D",
+      "#1D646B",
+      "#58A5A6",
+      "#F2A18B",
+      "#FBE7DB"
+    ],
+    "colors": {
+      "customPrimaryColor": 4280116331,
+      "customSecondaryColor": 4288892220,
+      "sidebarBackgroundColor": 4293259502,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4294047990,
+      "bubbleAiTextColor": 4279649869,
+      "bubbleUserBubbleColor": 4280116331,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4280116331
+    }
+  },
+  {
+    "id": "11-coral-dark",
+    "groupId": "11-coral",
+    "groupName": "珊瑚海岸",
+    "name": "珊瑚海岸 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#16464D",
+      "#1D646B",
+      "#58A5A6",
+      "#F2A18B",
+      "#FBE7DB"
+    ],
+    "colors": {
+      "customPrimaryColor": 4287024591,
+      "customSecondaryColor": 4294091147,
+      "sidebarBackgroundColor": 4279381040,
+      "inputBackgroundColor": 4279843904,
+      "bubbleAiBubbleColor": 4279843904,
+      "bubbleAiTextColor": 4294698971,
+      "bubbleUserBubbleColor": 4280116331,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4280116331
+    }
+  },
+  {
+    "id": "12-silver-light",
+    "groupId": "12-silver",
+    "groupName": "月光银灰",
+    "name": "月光银灰 · 日间",
+    "mode": "light",
+    "palette": [
+      "#364152",
+      "#4B586C",
+      "#8795AA",
+      "#CBD8ED",
+      "#EFF1F6"
+    ],
+    "colors": {
+      "customPrimaryColor": 4283127916,
+      "customSecondaryColor": 4283590016,
+      "sidebarBackgroundColor": 4293389556,
+      "inputBackgroundColor": 4294967295,
+      "bubbleAiBubbleColor": 4294046969,
+      "bubbleAiTextColor": 4281745746,
+      "bubbleUserBubbleColor": 4283127916,
+      "bubbleUserTextColor": 4294967295,
+      "cursorUserBubbleColor": 4283127916
+    }
+  },
+  {
+    "id": "12-silver-dark",
+    "groupId": "12-silver",
+    "groupName": "月光银灰",
+    "name": "月光银灰 · 夜间",
+    "mode": "dark",
+    "palette": [
+      "#364152",
+      "#4B586C",
+      "#8795AA",
+      "#CBD8ED",
+      "#EFF1F6"
+    ],
+    "colors": {
+      "customPrimaryColor": 4291549421,
+      "customSecondaryColor": 4288984012,
+      "sidebarBackgroundColor": 4280231473,
+      "inputBackgroundColor": 4280955971,
+      "bubbleAiBubbleColor": 4280955971,
+      "bubbleAiTextColor": 4293915126,
+      "bubbleUserBubbleColor": 4283127916,
+      "bubbleUserTextColor": 4293915126,
+      "cursorUserBubbleColor": 4283127916
+    }
+  }
+]

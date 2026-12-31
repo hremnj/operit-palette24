@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "api_version": "2.0.1",
+  "supported_platforms": [
+    "android"
+  ],
+  "toolpkg_id": "com.local.palette24",
+  "version": "1.0.0",
+  "display_name": "24款主题配色",
+  "description": "12组日夜配色；用户明确操作后应用，保留其他外观偏好。",
+  "main": "dist/main.js",
+  "subpackages": [],
+  "logo": "palette_logo",
+  "resources": [
+    {
+      "key": "palette_logo",
+      "path": "resources/logo.svg",
+      "mime": "image/svg+xml"
+    },
+    {
+      "key": "palette_cover",
+      "path": "resources/cover.svg",
+      "mime": "image/svg+xml"
+    }
+  ]
+}

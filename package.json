@@ -1,0 +1,13 @@
+{
+  "name": "operit-palette24",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && python3 build.py",
+    "test": "node tests/check.cjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,764 @@
+[
+    {
+        "field": "themeMode",
+        "key": "theme_mode",
+        "kind": "Enum",
+        "required": true
+    },
+    {
+        "field": "useCustomColors",
+        "key": "use_custom_colors",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "customPrimaryColor",
+        "key": "custom_primary_color",
+        "kind": "OptionalColor",
+        "required": true
+    },
+    {
+        "field": "customSecondaryColor",
+        "key": "custom_secondary_color",
+        "kind": "OptionalColor",
+        "required": true
+    },
+    {
+        "field": "useBackgroundImage",
+        "key": "use_background_image",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "backgroundImageUri",
+        "key": "background_image_uri",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "backgroundMediaType",
+        "key": "background_media_type",
+        "kind": "Enum",
+        "required": true
+    },
+    {
+        "field": "backgroundImageOpacity",
+        "key": "background_image_opacity",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "videoBackgroundMuted",
+        "key": "video_background_muted",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "videoBackgroundLoop",
+        "key": "video_background_loop",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "useBackgroundBlur",
+        "key": "use_background_blur",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "backgroundBlurRadius",
+        "key": "background_blur_radius",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "transparentSurfaceEnabled",
+        "key": "transparent_surface_enabled",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "chatInputFloating",
+        "key": "chat_input_floating",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "inputStyle",
+        "key": "input_style",
+        "kind": "Enum",
+        "required": true
+    },
+    {
+        "field": "bubbleShowAvatar",
+        "key": "bubble_show_avatar",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "bubbleWideLayoutEnabled",
+        "key": "bubble_wide_layout_enabled",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "cursorUserBubbleColor",
+        "key": "cursor_user_bubble_color",
+        "kind": "OptionalColor",
+        "required": true
+    },
+    {
+        "field": "bubbleUserBubbleColor",
+        "key": "bubble_user_bubble_color",
+        "kind": "OptionalColor",
+        "required": true
+    },
+    {
+        "field": "bubbleAiBubbleColor",
+        "key": "bubble_ai_bubble_color",
+        "kind": "OptionalColor",
+        "required": true
+    },
+    {
+        "field": "bubbleUserTextColor",
+        "key": "bubble_user_text_color",
+        "kind": "OptionalColor",
+        "required": true
+    },
+    {
+        "field": "bubbleAiTextColor",
+        "key": "bubble_ai_text_color",
+        "kind": "OptionalColor",
+        "required": true
+    },
+    {
+        "field": "bubbleUserUseImage",
+        "key": "bubble_user_use_image",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "bubbleAiUseImage",
+        "key": "bubble_ai_use_image",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageUri",
+        "key": "bubble_user_image_uri",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageUri",
+        "key": "bubble_ai_image_uri",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageRenderMode",
+        "key": "bubble_user_image_render_mode",
+        "kind": "Enum",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageRenderMode",
+        "key": "bubble_ai_image_render_mode",
+        "kind": "Enum",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageCropLeft",
+        "key": "bubble_user_image_crop_left",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageCropTop",
+        "key": "bubble_user_image_crop_top",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageCropRight",
+        "key": "bubble_user_image_crop_right",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageCropBottom",
+        "key": "bubble_user_image_crop_bottom",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageRepeatStart",
+        "key": "bubble_user_image_repeat_start",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageRepeatEnd",
+        "key": "bubble_user_image_repeat_end",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageRepeatYStart",
+        "key": "bubble_user_image_repeat_y_start",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageRepeatYEnd",
+        "key": "bubble_user_image_repeat_y_end",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserImageScale",
+        "key": "bubble_user_image_scale",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageCropLeft",
+        "key": "bubble_ai_image_crop_left",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageCropTop",
+        "key": "bubble_ai_image_crop_top",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageCropRight",
+        "key": "bubble_ai_image_crop_right",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageCropBottom",
+        "key": "bubble_ai_image_crop_bottom",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageRepeatStart",
+        "key": "bubble_ai_image_repeat_start",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageRepeatEnd",
+        "key": "bubble_ai_image_repeat_end",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageRepeatYStart",
+        "key": "bubble_ai_image_repeat_y_start",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageRepeatYEnd",
+        "key": "bubble_ai_image_repeat_y_end",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiImageScale",
+        "key": "bubble_ai_image_scale",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserRoundedCornersEnabled",
+        "key": "bubble_rounded_corners_enabled",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "bubbleAiRoundedCornersEnabled",
+        "key": "bubble_ai_rounded_corners_enabled",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "bubbleUserContentPaddingLeft",
+        "key": "bubble_content_padding_left",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserContentPaddingRight",
+        "key": "bubble_content_padding_right",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiContentPaddingLeft",
+        "key": "bubble_ai_content_padding_left",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleAiContentPaddingRight",
+        "key": "bubble_ai_content_padding_right",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "customUserAvatarUri",
+        "key": "custom_user_avatar_uri",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "avatarShape",
+        "key": "avatar_shape",
+        "kind": "Enum",
+        "required": true
+    },
+    {
+        "field": "avatarCornerRadius",
+        "key": "avatar_corner_radius",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "useCustomFont",
+        "key": "use_custom_font",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "fontType",
+        "key": "font_type",
+        "kind": "Enum",
+        "required": true
+    },
+    {
+        "field": "systemFontName",
+        "key": "system_font_name",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "customFontPath",
+        "key": "custom_font_path",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "fontScale",
+        "key": "font_scale",
+        "kind": "Number",
+        "required": true
+    },
+    {
+        "field": "bubbleUserUseCustomFont",
+        "key": "bubble_user_use_custom_font",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "bubbleUserFontType",
+        "key": "bubble_user_font_type",
+        "kind": "Enum",
+        "required": true
+    },
+    {
+        "field": "bubbleUserSystemFontName",
+        "key": "bubble_user_system_font_name",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "bubbleUserCustomFontPath",
+        "key": "bubble_user_custom_font_path",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "bubbleAiUseCustomFont",
+        "key": "bubble_ai_use_custom_font",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "bubbleAiFontType",
+        "key": "bubble_ai_font_type",
+        "kind": "Enum",
+        "required": true
+    },
+    {
+        "field": "bubbleAiSystemFontName",
+        "key": "bubble_ai_system_font_name",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "bubbleAiCustomFontPath",
+        "key": "bubble_ai_custom_font_path",
+        "kind": "OptionalString",
+        "required": true
+    },
+    {
+        "field": "showThinkingProcess",
+        "key": "show_thinking_process",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "showModelProvider",
+        "key": "show_model_provider",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "showModelName",
+        "key": "show_model_name",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "showRoleName",
+        "key": "show_role_name",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "showUserName",
+        "key": "show_user_name",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "showMessageTokenStats",
+        "key": "show_message_token_stats",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "showMessageTimingStats",
+        "key": "show_message_timing_stats",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "showMessageTimestamp",
+        "key": "show_message_timestamp",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "showInputProcessingStatus",
+        "key": "show_input_processing_status",
+        "kind": "Boolean",
+        "required": true
+    },
+    {
+        "field": "sidebarBackgroundColor",
+        "key": "sidebar_background_color",
+        "kind": "OptionalColor",
+        "required": false
+    },
+    {
+        "field": "useSidebarBackgroundImage",
+        "key": "use_sidebar_background_image",
+        "kind": "Boolean",
+        "required": false
+    },
+    {
+        "field": "sidebarBackgroundImageUri",
+        "key": "sidebar_background_image_uri",
+        "kind": "OptionalString",
+        "required": false
+    },
+    {
+        "field": "sidebarBackgroundImageOpacity",
+        "key": "sidebar_background_image_opacity",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "sidebarSurfaceStyle",
+        "key": "sidebar_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "sidebarButtonSurfaceStyle",
+        "key": "sidebar_button_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "topBarSurfaceStyle",
+        "key": "top_bar_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "inputSurfaceStyle",
+        "key": "input_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "cursorUserBubbleSurfaceStyle",
+        "key": "cursor_user_bubble_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "userBubbleSurfaceStyle",
+        "key": "user_bubble_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "aiBubbleSurfaceStyle",
+        "key": "ai_bubble_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "panelSurfaceStyle",
+        "key": "panel_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "cardSurfaceStyle",
+        "key": "card_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "controlSurfaceStyle",
+        "key": "control_surface_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "chatContentHorizontalPadding",
+        "key": "chat_content_horizontal_padding",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "chatSettingsButtonRightMargin",
+        "key": "chat_settings_button_right_margin",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "aiMarkdownLineHeight",
+        "key": "ai_markdown_line_height",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "aiMarkdownLetterSpacing",
+        "key": "ai_markdown_letter_spacing",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "codeFontType",
+        "key": "code_font_type",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "codeFontSystemName",
+        "key": "code_font_system_name",
+        "kind": "OptionalString",
+        "required": false
+    },
+    {
+        "field": "codeFontPath",
+        "key": "code_font_path",
+        "kind": "OptionalString",
+        "required": false
+    },
+    {
+        "field": "themePaletteJson",
+        "key": "theme_palette_json",
+        "kind": "OptionalPalette",
+        "required": false
+    },
+    {
+        "field": "inputBackgroundColor",
+        "key": "input_background_color",
+        "kind": "OptionalColor",
+        "required": false
+    },
+    {
+        "field": "inputRoundedCornersEnabled",
+        "key": "input_rounded_corners_enabled",
+        "kind": "Boolean",
+        "required": false
+    },
+    {
+        "field": "inputUseImage",
+        "key": "input_use_image",
+        "kind": "Boolean",
+        "required": false
+    },
+    {
+        "field": "inputImageUri",
+        "key": "input_image_uri",
+        "kind": "OptionalString",
+        "required": false
+    },
+    {
+        "field": "inputImageRenderMode",
+        "key": "input_image_render_mode",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "inputImageCropLeft",
+        "key": "input_image_crop_left",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputImageCropTop",
+        "key": "input_image_crop_top",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputImageCropRight",
+        "key": "input_image_crop_right",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputImageCropBottom",
+        "key": "input_image_crop_bottom",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputImageRepeatStart",
+        "key": "input_image_repeat_start",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputImageRepeatEnd",
+        "key": "input_image_repeat_end",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputImageRepeatYStart",
+        "key": "input_image_repeat_y_start",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputImageRepeatYEnd",
+        "key": "input_image_repeat_y_end",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputImageScale",
+        "key": "input_image_scale",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputSettingsAsset",
+        "key": "input_settings_asset",
+        "kind": "OptionalString",
+        "required": false
+    },
+    {
+        "field": "inputSettingsAssetSize",
+        "key": "input_settings_asset_size",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputAttachmentAsset",
+        "key": "input_attachment_asset",
+        "kind": "OptionalString",
+        "required": false
+    },
+    {
+        "field": "inputAttachmentAssetSize",
+        "key": "input_attachment_asset_size",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputMicAsset",
+        "key": "input_mic_asset",
+        "kind": "OptionalString",
+        "required": false
+    },
+    {
+        "field": "inputMicAssetSize",
+        "key": "input_mic_asset_size",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputSendAsset",
+        "key": "input_send_asset",
+        "kind": "OptionalString",
+        "required": false
+    },
+    {
+        "field": "inputSendAssetSize",
+        "key": "input_send_asset_size",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "inputStopAsset",
+        "key": "input_stop_asset",
+        "kind": "OptionalString",
+        "required": false
+    },
+    {
+        "field": "inputStopAssetSize",
+        "key": "input_stop_asset_size",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "userChatStyle",
+        "key": "user_chat_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "aiChatStyle",
+        "key": "ai_chat_style",
+        "kind": "Enum",
+        "required": false
+    },
+    {
+        "field": "aiAvatarSize",
+        "key": "ai_avatar_size",
+        "kind": "Number",
+        "required": false
+    },
+    {
+        "field": "userAvatarSize",
+        "key": "user_avatar_size",
+        "kind": "Number",
+        "required": false
+    }
+]
